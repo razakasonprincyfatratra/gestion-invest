@@ -45,7 +45,7 @@ export default function About() {
             {/* Key points */}
             <div className="obs opacity-0 translate-y-6 transition-all duration-700 grid grid-cols-1 sm:grid-cols-3 gap-4" style={{ transitionDelay: "0.2s" }}>
               {[
-                { Icon: MapPin, label: "Antananarivo", sub: "Madagascar" },
+                { Icon: MapPin, label: "Ambanidia, Antananarivo", sub: "Madagascar" },
                 { Icon: Award, label: "Fondée en " + COMPANY.founded, sub: "Expérience locale" },
                 { Icon: Users, label: "Équipe dédiée", sub: "Experts passionnés" },
               ].map(({ Icon, label, sub }) => (

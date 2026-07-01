@@ -1,5 +1,5 @@
 "use client";
-import { Mail, Phone, MapPin, Github, Linkedin, Twitter } from "lucide-react";
+import { Mail, Phone, MapPin, Github, Linkedin, Twitter, Facebook } from "lucide-react";
 import { COMPANY, NAV_LINKS, SERVICES } from "@/lib/constants";
 
 export default function Footer() {
@@ -26,7 +26,7 @@ export default function Footer() {
               {[
                 { Icon: Github, href: "#" },
                 { Icon: Linkedin, href: "#" },
-                { Icon: Twitter, href: "#" },
+                { Icon: Facebook, href: "//web.facebook.com/people/Gestion-Invest/100067239464004/?fref=nf&ref=embed_post" },
               ].map(({ Icon, href }, i) => (
                 <a
                   key={i}

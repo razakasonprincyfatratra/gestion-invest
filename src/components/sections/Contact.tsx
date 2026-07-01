@@ -181,8 +181,11 @@ export default function Contact() {
               <div className="text-white/40 text-xs uppercase tracking-wider mb-3">
                 Disponibilité
               </div>
-              <div className="text-white text-sm font-medium mb-1">Lundi – Vendredi</div>
+              <div className="text-white text-sm font-medium mb-1">Présentiel : Lundi – Vendredi</div>
               <div className="text-white/60 text-sm">08h00 – 18h00 (EAT)</div>
+              <div className="text-white text-sm font-medium mb-1">__________________________________</div>
+              <div className="text-white text-sm font-medium mb-1">Non Présentiel : Lundi – Vendredi</div>
+              <div className="text-white/60 text-sm">A partir de 19h30 (EAT)</div>
               <div className="mt-3 flex items-center gap-2">
                 <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
                 <span className="text-green-400 text-xs font-medium">Disponible maintenant</span>

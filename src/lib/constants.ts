@@ -187,6 +187,7 @@ export const REALISATIONS = [
     tech: ["E-commerce", "Marketplace", "Madagascar", "Multi-vendeurs"],
     color: "#C8962E",
     year: "2024",
+    url: "https://varotra.mg",
   },
   {
     id: "efaina",
@@ -197,6 +198,29 @@ export const REALISATIONS = [
     tech: ["Next.js 14", "TypeScript", "TailwindCSS", "API REST"],
     color: "#1B4F8A",
     year: "2024",
+    url: "https://efaina.com",
+  },
+  {
+    id: "duerp",
+    title: "duerp-enligne.com",
+    category: "Solution RH / Conformité",
+    description:
+      "Plateforme en ligne pour la création et la gestion du Document Unique d'Évaluation des Risques Professionnels (DUERP), destinée aux entreprises souhaitant simplifier leurs obligations réglementaires en matière de sécurité au travail.",
+    tech: ["Plateforme Web", "RH & Conformité", "SaaS"],
+    color: "#0B1E3D",
+    year: "2024",
+    url: "https://www.duerp-enligne.com/",
+  },
+  {
+    id: "speedtourism",
+    title: "speedtourism.fr",
+    category: "Tourisme / Réservation",
+    description:
+      "Plateforme dédiée au secteur du tourisme, permettant la découverte et la réservation rapide d'activités et de prestations touristiques.",
+    tech: ["Plateforme Web", "Tourisme", "Réservation en ligne"],
+    color: "#C8962E",
+    year: "2024",
+    url: "https://www.speedtourism.fr/",
   },
 ];
 

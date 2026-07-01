@@ -32,9 +32,12 @@ export default function Realisations() {
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {REALISATIONS.map((project, i) => (
-            <div
+            <a
               key={project.id}
-              className="obs opacity-0 translate-y-6 transition-all duration-700 group bg-white rounded-2xl overflow-hidden card-hover"
+              href={project.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="obs opacity-0 translate-y-6 transition-all duration-700 group bg-white rounded-2xl overflow-hidden card-hover block"
               style={{ transitionDelay: `${i * 100}ms`, border: "1px solid #eee" }}
             >
               {/* Color header */}
@@ -74,11 +77,11 @@ export default function Realisations() {
                   ))}
                 </div>
 
-                <div className="flex items-center gap-2 text-sm font-semibold text-[#1B4F8A] group-hover:text-[#C8962E] transition-colors cursor-pointer">
-                  Voir le projet <ArrowRight size={14} className="group-hover:translate-x-1 transition-transform" />
+                <div className="flex items-center gap-2 text-sm font-semibold text-[#1B4F8A] group-hover:text-[#C8962E] transition-colors">
+                  Voir le site <ExternalLink size={14} className="group-hover:translate-x-1 transition-transform" />
                 </div>
               </div>
-            </div>
+            </a>
           ))}
         </div>
 
