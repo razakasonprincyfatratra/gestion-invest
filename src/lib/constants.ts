@@ -194,7 +194,7 @@ export const REALISATIONS = [
     title: "efaina.com",
     category: "FinTech / Plateforme API",
     description:
-      "Plateforme unifiée de Mobile Money en Madagascar, agrégeant Airtel Money, MVola et Orange Money via une API unique. Interface moderne Next.js avec animations fluides.",
+      "Plateforme unifiée de Mobile Money à Madagascar, agrégeant Airtel Money, MVola et Orange Money via une API unique. Interface moderne Next.js avec animations fluides.",
     tech: ["Next.js 14", "TypeScript", "TailwindCSS", "API REST"],
     color: "#1B4F8A",
     year: "2024",
@@ -208,7 +208,7 @@ export const REALISATIONS = [
       "Plateforme en ligne pour la création et la gestion du Document Unique d'Évaluation des Risques Professionnels (DUERP), destinée aux entreprises souhaitant simplifier leurs obligations réglementaires en matière de sécurité au travail.",
     tech: ["Plateforme Web", "RH & Conformité", "SaaS"],
     color: "#0B1E3D",
-    year: "2024",
+    year: "2025",
     url: "https://www.duerp-enligne.com/",
   },
   {
@@ -219,7 +219,7 @@ export const REALISATIONS = [
       "Plateforme dédiée au secteur du tourisme, permettant la découverte et la réservation rapide d'activités et de prestations touristiques.",
     tech: ["Plateforme Web", "Tourisme", "Réservation en ligne"],
     color: "#C8962E",
-    year: "2024",
+    year: "2021",
     url: "https://www.speedtourism.fr/",
   },
 ];
